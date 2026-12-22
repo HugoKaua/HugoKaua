@@ -76,6 +76,7 @@ Me chamo Hugo Kauã, tenho 21 anos e sou de Guarulhos/SP. Sou formado em Anális
 
 | Projeto | O que faz | Stack |
 |---|---|---|
+| [**NetMonitor**](https://github.com/HugoKaua/NetMonitor) | Monitoramento de rede em tempo real por ping, TCP e SNMP, com histórico, quedas e avisos ([abrir](https://hugokaua.github.io/NetMonitor/)) | FastAPI, React, TypeScript, WebSocket |
 | [**NetSweep**](https://github.com/HugoKaua/NetSweep) | Varredura de rede: hosts ativos, portas TCP, SNMP e relatório em CSV/HTML | Python |
 | [**InvenTrack**](https://github.com/HugoKaua/Inventrack) | Inventário de ativos de TI em linha de comando, com arquitetura em camadas e testes | Java, Maven, JUnit 5 |
 | [**Clima Agora**](https://github.com/HugoKaua/weather-app) | Previsão do tempo com busca por cidade e fundo que muda com o clima ([abrir](https://hugokaua.github.io/weather-app/)) | JavaScript, Open-Meteo |
