@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=C9A227&center=true&vCenter=true&width=560&lines=Support+Analyst+%26+Infraestrutura;Automa%C3%A7%C3%A3o+com+Python+e+PowerShell;Em+transi%C3%A7%C3%A3o+para+Desenvolvimento" alt="typing-svg" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=C9A227&center=true&vCenter=true&width=560&lines=Suporte+T%C3%A9cnico+N2+%26+Infraestrutura;Automa%C3%A7%C3%A3o+com+Python+e+PowerShell;Em+transi%C3%A7%C3%A3o+para+Desenvolvimento" alt="typing-svg" />
 </p>
 
-Me chamo Hugo Kauã, tenho 21 anos e sou de Guarulhos/SP. Sou formado em Análise e Desenvolvimento de Sistemas (ENIAC) e atuo profissionalmente com Support Analyst, Active Directory e infraestrutura de redes. Venho automatizando rotinas do meu trabalho com Python e PowerShell (monitoramento de impressoras via SNMP, clonagem em massa de dispositivos USB) e estou consolidando minha transição para desenvolvimento de software.
+Me chamo Hugo Kauã, tenho 21 anos e sou de Guarulhos/SP. Sou formado em Análise e Desenvolvimento de Sistemas (ENIAC) e atuo profissionalmente com suporte técnico N2, Active Directory e infraestrutura de redes. Venho automatizando rotinas do meu trabalho com Python e PowerShell (monitoramento de impressoras via SNMP, clonagem em massa de dispositivos USB) e estou consolidando minha transição para desenvolvimento de software.
 
 <p align="left">
     <a href="https://github.com/HugoKaua?tab=repositories&sort=stargazers">
@@ -88,6 +88,18 @@ Me chamo Hugo Kauã, tenho 21 anos e sou de Guarulhos/SP. Sou formado em Anális
 
 <br/>
 <br/>
+
+### 🚀 Projetos
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [**NetSweep**](https://github.com/HugoKaua/NetSweep) | Varredura de rede: hosts ativos, portas TCP, SNMP e relatório em CSV/HTML | Python |
+| [**InvenTrack**](https://github.com/HugoKaua/Inventrack) | Inventário de ativos de TI em linha de comando, com arquitetura em camadas e testes | Java, Maven, JUnit 5 |
+| [**Clima Agora**](https://github.com/HugoKaua/weather-app) | Previsão do tempo com busca por cidade e fundo que muda com o clima | JavaScript, Open-Meteo |
+
+🌐 [Portfólio](https://hugokaua.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/hugokalves)
+
+**Estudos:** [Currículo online](https://github.com/HugoKaua/Dio-Projects) · [Terraform na Azure (fork)](https://github.com/HugoKaua/auladevopsfundamentals) · [Prompt de personal trainer](https://github.com/HugoKaua/a-personal-trainerDIO)
 
 ### 📊 Estatísticas
 
