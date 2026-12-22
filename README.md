@@ -8,23 +8,6 @@
 
 Me chamo Hugo Kauã, tenho 21 anos e sou de Guarulhos/SP. Sou formado em Análise e Desenvolvimento de Sistemas (ENIAC) e atuo profissionalmente com suporte técnico N2, Active Directory e infraestrutura de redes. Venho automatizando rotinas do meu trabalho com Python e PowerShell (monitoramento de impressoras via SNMP, clonagem em massa de dispositivos USB) e estou consolidando minha transição para desenvolvimento de software.
 
-<p align="left">
-    <a href="https://github.com/HugoKaua?tab=repositories&sort=stargazers">
-        <img
-            alt="Total de estrelas"
-            title="Total de estrelas GitHub"
-            src="https://custom-icon-badges.demolab.com/github/stars/HugoKaua?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/HugoKaua?tab=followers">
-        <img
-            alt="Seguidores"
-            title="Me siga no GitHub"
-            src="https://custom-icon-badges.demolab.com/github/followers/HugoKaua?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
-
 ---
 
 ### Linguagens e Tecnologias
