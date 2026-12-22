@@ -95,7 +95,7 @@ Me chamo Hugo Kauã, tenho 21 anos e sou de Guarulhos/SP. Sou formado em Anális
 |---|---|---|
 | [**NetSweep**](https://github.com/HugoKaua/NetSweep) | Varredura de rede: hosts ativos, portas TCP, SNMP e relatório em CSV/HTML | Python |
 | [**InvenTrack**](https://github.com/HugoKaua/Inventrack) | Inventário de ativos de TI em linha de comando, com arquitetura em camadas e testes | Java, Maven, JUnit 5 |
-| [**Clima Agora**](https://github.com/HugoKaua/weather-app) | Previsão do tempo com busca por cidade e fundo que muda com o clima | JavaScript, Open-Meteo |
+| [**Clima Agora**](https://github.com/HugoKaua/weather-app) | Previsão do tempo com busca por cidade e fundo que muda com o clima ([abrir](https://hugokaua.github.io/weather-app/)) | JavaScript, Open-Meteo |
 
 🌐 [Portfólio](https://hugokaua.github.io) · 📄 [Currículo](https://hugokaua.github.io/curriculo/) · 💼 [LinkedIn](https://www.linkedin.com/in/hugokalves)
 
